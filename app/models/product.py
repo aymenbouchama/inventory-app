@@ -20,10 +20,10 @@ class Product:
             self.stock -= quantity
             return "Sale completed"
     
-        def restock(self, quantity):
-            if quantity <= 0:
-                return "Invalid quantity"
+    def restock(self, quantity):
+        if quantity <= 0:
+            return "Invalid quantity"
     
-            self.stock += quantity
-            return "Restock completed"
+        self.stock += quantity
+        return "Restock completed"
     

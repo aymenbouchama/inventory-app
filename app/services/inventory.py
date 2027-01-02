@@ -1,4 +1,4 @@
-from product import Product
+from app.models.product import Product
 
 class Inventory:
     def __init__(self):
